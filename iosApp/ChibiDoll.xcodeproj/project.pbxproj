@@ -7,61 +7,61 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		16148D9F451744968A76A5F4 /* ChibiDollApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C205F9EDE9C416BA6EC5723 /* ChibiDollApp.swift */; };
-		AE81E3734CC644778D23C62E /* CatalogModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C079B95EDA4E5FB4D94503 /* CatalogModel.swift */; };
-		CCC3B1880EC540CDB55BD440 /* CharacterModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2A468CA4EB345D8B0231E83 /* CharacterModel.swift */; };
-		81ECA140E3F84AEFB85C06C2 /* RoomModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0C9C47BFBE94E34901007E5 /* RoomModel.swift */; };
-		BF20DBA3CCB549559E249423 /* SkinTonePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D028AE972734DBB8183C863 /* SkinTonePalette.swift */; };
-		D19590806F14451AB6BE43A5 /* CatalogRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDDD82027877491784F380DE /* CatalogRepository.swift */; };
-		61ECF4126AA2477084DCA355 /* CharacterLogicHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D7A820F7F724AF6AFADF5E5 /* CharacterLogicHelper.swift */; };
-		85EA667178834792875047EE /* ImageCacheManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 046DB94F4CC74996A0242B59 /* ImageCacheManager.swift */; };
-		377A6D0A526F44048888A453 /* RoomRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBDA4DC83F924AF7AE3F6436 /* RoomRepository.swift */; };
-		22048DF6410B41ADB1F9F98F /* CuteSoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4060F808A1E43378954AAA9 /* CuteSoundManager.swift */; };
-		B12C82C046CD403C9B09C73B /* ChibiDollRendererView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 409908F037D744CC908F500C /* ChibiDollRendererView.swift */; };
-		8548273C2BFE442AB6C930C0 /* EditorStudioBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEE25497E49440F3B9988594 /* EditorStudioBackgroundView.swift */; };
-		6939F477871F48B784B0EA79 /* PackTabsBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 359D22878EA74133B7679886 /* PackTabsBarView.swift */; };
-		5D3D241E173B4B41B46A2C98 /* CategoryTabsBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 382CAA410A874F57A159E82E /* CategoryTabsBarView.swift */; };
-		CBBB8E28D5BA451094AD061F /* ItemGridPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B56929FEC24142B417A63A /* ItemGridPanelView.swift */; };
-		B6EAA78734B74F6493B42E2B /* SkinToneSliderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F691E9639FE450EB7CB11E4 /* SkinToneSliderView.swift */; };
-		F16F3A8E7DAD432685C5F62F /* RoomStageCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB5DE3D8D76E4896B00C7F86 /* RoomStageCanvasView.swift */; };
-		F8FFA2F6C1A04496B597D69E /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4EE996FE94842E882823DDA /* HomeScreen.swift */; };
-		6AF6281FC4AF4D8DBE60FC37 /* RoomScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03E212FE6447494C896E1F89 /* RoomScreen.swift */; };
-		83B322B20AD5466CBCF201D2 /* CharacterEditorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22A736D660924D8EABF3AE85 /* CharacterEditorScreen.swift */; };
-		9F16F982B876441E9953B801 /* AlbumScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E24E0D37514357BE20FF7E /* AlbumScreen.swift */; };
-		92FA14E5AD5F4D5BB380FC48 /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A37B6FF95744670B95BD026 /* SettingsScreen.swift */; };
-		84F3255FAEF445B6883AE073 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 264E307558BD4884B7AE1822 /* Assets.xcassets */; };
+		71A9400DD12340F998DD98CC /* ChibiDollApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA61CD2C43954A8BB9BF37E9 /* ChibiDollApp.swift */; };
+		D750D4BD6E474950BC42EC63 /* CatalogModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 953050AB0CFA4D3A8A4277CD /* CatalogModel.swift */; };
+		D05CD3EA2F5B4F4DA129C131 /* CharacterModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68F1E754C1D84A68A91BBB8C /* CharacterModel.swift */; };
+		5599A20EC4294286B1B33E6A /* RoomModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02440A62603E4B9DA8B166B5 /* RoomModel.swift */; };
+		B677FB57C8FB4113A37E6284 /* SkinTonePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28C31ED586F14F46B943E83C /* SkinTonePalette.swift */; };
+		AC80E229553D4C7B9CDBD13A /* CatalogRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC02466521F44D70A820BC22 /* CatalogRepository.swift */; };
+		390F200AA31B4CCC9485BC76 /* CharacterLogicHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D890021125458A9569D5A1 /* CharacterLogicHelper.swift */; };
+		7B72F516ED434EEBB697C459 /* ImageCacheManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7960D5FB245A44D9A5D007D9 /* ImageCacheManager.swift */; };
+		F782D7F3EA5B4CD4897B42A0 /* RoomRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30E9B6B4B2274505B04E912C /* RoomRepository.swift */; };
+		7A73C431B484422D9748947C /* CuteSoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF2CEEC84F2449B1AE7895FA /* CuteSoundManager.swift */; };
+		BEA959723CFE4D729B670550 /* ChibiDollRendererView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF369BFB87DE4B80BD0EC09C /* ChibiDollRendererView.swift */; };
+		FA3AF187B3EE448AB62F4DF5 /* EditorStudioBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CE210600CAF42F0A13B5045 /* EditorStudioBackgroundView.swift */; };
+		EB79234F934B474799CF1FCB /* PackTabsBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AF7C4B7B30F4773A607528B /* PackTabsBarView.swift */; };
+		0C868083ADDC4DB88EA0782B /* CategoryTabsBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F306A716845948AEB8F7EE43 /* CategoryTabsBarView.swift */; };
+		45C5579CA28B4CABA2BE6373 /* ItemGridPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0138D210CFB3447098E23F6C /* ItemGridPanelView.swift */; };
+		14E4370AFF4A41B0BBC0B3FF /* SkinToneSliderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 724F7F7730D34EC8A5AF0F4F /* SkinToneSliderView.swift */; };
+		EE25DFE7A0304ECF95277F93 /* RoomStageCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A7AE9DD86F4CBF90D09C30 /* RoomStageCanvasView.swift */; };
+		310664F6A286499980BE92B1 /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F81DB3E9904DD99EB0EC7C /* HomeScreen.swift */; };
+		F83FB868FDF3467EAE6DC6BB /* RoomScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 967AC79A2C254AAC9E1C76AF /* RoomScreen.swift */; };
+		7CFAA236E9844A48BCA0596B /* CharacterEditorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514B2E288F3243DD85653FFC /* CharacterEditorScreen.swift */; };
+		5333ACA66E084B9F9C6B5FF4 /* AlbumScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = D177F39936DD441C98D7F068 /* AlbumScreen.swift */; };
+		ED5A781170F449C88500C363 /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDCC952DA99247CAA0B16D92 /* SettingsScreen.swift */; };
+		A11DDF88BBC04B02B6BAE425 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7153D2BE56914342909AE7D2 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		6C205F9EDE9C416BA6EC5723 /* ChibiDollApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ChibiDollApp.swift"; path = "ChibiDoll/App/ChibiDollApp.swift"; sourceTree = "<group>"; };
-		23C079B95EDA4E5FB4D94503 /* CatalogModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CatalogModel.swift"; path = "ChibiDoll/Models/CatalogModel.swift"; sourceTree = "<group>"; };
-		C2A468CA4EB345D8B0231E83 /* CharacterModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CharacterModel.swift"; path = "ChibiDoll/Models/CharacterModel.swift"; sourceTree = "<group>"; };
-		C0C9C47BFBE94E34901007E5 /* RoomModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RoomModel.swift"; path = "ChibiDoll/Models/RoomModel.swift"; sourceTree = "<group>"; };
-		1D028AE972734DBB8183C863 /* SkinTonePalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SkinTonePalette.swift"; path = "ChibiDoll/Services/SkinTonePalette.swift"; sourceTree = "<group>"; };
-		CDDD82027877491784F380DE /* CatalogRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CatalogRepository.swift"; path = "ChibiDoll/Services/CatalogRepository.swift"; sourceTree = "<group>"; };
-		7D7A820F7F724AF6AFADF5E5 /* CharacterLogicHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CharacterLogicHelper.swift"; path = "ChibiDoll/Services/CharacterLogicHelper.swift"; sourceTree = "<group>"; };
-		046DB94F4CC74996A0242B59 /* ImageCacheManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ImageCacheManager.swift"; path = "ChibiDoll/Services/ImageCacheManager.swift"; sourceTree = "<group>"; };
-		FBDA4DC83F924AF7AE3F6436 /* RoomRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RoomRepository.swift"; path = "ChibiDoll/Services/RoomRepository.swift"; sourceTree = "<group>"; };
-		D4060F808A1E43378954AAA9 /* CuteSoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CuteSoundManager.swift"; path = "ChibiDoll/Services/CuteSoundManager.swift"; sourceTree = "<group>"; };
-		409908F037D744CC908F500C /* ChibiDollRendererView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ChibiDollRendererView.swift"; path = "ChibiDoll/Views/Components/ChibiDollRendererView.swift"; sourceTree = "<group>"; };
-		BEE25497E49440F3B9988594 /* EditorStudioBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EditorStudioBackgroundView.swift"; path = "ChibiDoll/Views/Components/EditorStudioBackgroundView.swift"; sourceTree = "<group>"; };
-		359D22878EA74133B7679886 /* PackTabsBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PackTabsBarView.swift"; path = "ChibiDoll/Views/Components/PackTabsBarView.swift"; sourceTree = "<group>"; };
-		382CAA410A874F57A159E82E /* CategoryTabsBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CategoryTabsBarView.swift"; path = "ChibiDoll/Views/Components/CategoryTabsBarView.swift"; sourceTree = "<group>"; };
-		C4B56929FEC24142B417A63A /* ItemGridPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ItemGridPanelView.swift"; path = "ChibiDoll/Views/Components/ItemGridPanelView.swift"; sourceTree = "<group>"; };
-		2F691E9639FE450EB7CB11E4 /* SkinToneSliderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SkinToneSliderView.swift"; path = "ChibiDoll/Views/Components/SkinToneSliderView.swift"; sourceTree = "<group>"; };
-		FB5DE3D8D76E4896B00C7F86 /* RoomStageCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RoomStageCanvasView.swift"; path = "ChibiDoll/Views/Components/RoomStageCanvasView.swift"; sourceTree = "<group>"; };
-		E4EE996FE94842E882823DDA /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HomeScreen.swift"; path = "ChibiDoll/Views/Home/HomeScreen.swift"; sourceTree = "<group>"; };
-		03E212FE6447494C896E1F89 /* RoomScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RoomScreen.swift"; path = "ChibiDoll/Views/Room/RoomScreen.swift"; sourceTree = "<group>"; };
-		22A736D660924D8EABF3AE85 /* CharacterEditorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CharacterEditorScreen.swift"; path = "ChibiDoll/Views/Editor/CharacterEditorScreen.swift"; sourceTree = "<group>"; };
-		66E24E0D37514357BE20FF7E /* AlbumScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AlbumScreen.swift"; path = "ChibiDoll/Views/Album/AlbumScreen.swift"; sourceTree = "<group>"; };
-		7A37B6FF95744670B95BD026 /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsScreen.swift"; path = "ChibiDoll/Views/Settings/SettingsScreen.swift"; sourceTree = "<group>"; };
-		264E307558BD4884B7AE1822 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "ChibiDoll/Resources/Assets.xcassets"; sourceTree = "<group>"; };
-		14C72C19DF8A439C8875F560 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "ChibiDoll/Resources/Info.plist"; sourceTree = "<group>"; };
-		EF48B439373E451493986FB2 /* ChibiDoll.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ChibiDoll.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA61CD2C43954A8BB9BF37E9 /* ChibiDollApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ChibiDollApp.swift"; path = "ChibiDoll/App/ChibiDollApp.swift"; sourceTree = "<group>"; };
+		953050AB0CFA4D3A8A4277CD /* CatalogModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CatalogModel.swift"; path = "ChibiDoll/Models/CatalogModel.swift"; sourceTree = "<group>"; };
+		68F1E754C1D84A68A91BBB8C /* CharacterModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CharacterModel.swift"; path = "ChibiDoll/Models/CharacterModel.swift"; sourceTree = "<group>"; };
+		02440A62603E4B9DA8B166B5 /* RoomModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RoomModel.swift"; path = "ChibiDoll/Models/RoomModel.swift"; sourceTree = "<group>"; };
+		28C31ED586F14F46B943E83C /* SkinTonePalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SkinTonePalette.swift"; path = "ChibiDoll/Services/SkinTonePalette.swift"; sourceTree = "<group>"; };
+		CC02466521F44D70A820BC22 /* CatalogRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CatalogRepository.swift"; path = "ChibiDoll/Services/CatalogRepository.swift"; sourceTree = "<group>"; };
+		B3D890021125458A9569D5A1 /* CharacterLogicHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CharacterLogicHelper.swift"; path = "ChibiDoll/Services/CharacterLogicHelper.swift"; sourceTree = "<group>"; };
+		7960D5FB245A44D9A5D007D9 /* ImageCacheManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ImageCacheManager.swift"; path = "ChibiDoll/Services/ImageCacheManager.swift"; sourceTree = "<group>"; };
+		30E9B6B4B2274505B04E912C /* RoomRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RoomRepository.swift"; path = "ChibiDoll/Services/RoomRepository.swift"; sourceTree = "<group>"; };
+		EF2CEEC84F2449B1AE7895FA /* CuteSoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CuteSoundManager.swift"; path = "ChibiDoll/Services/CuteSoundManager.swift"; sourceTree = "<group>"; };
+		DF369BFB87DE4B80BD0EC09C /* ChibiDollRendererView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ChibiDollRendererView.swift"; path = "ChibiDoll/Views/Components/ChibiDollRendererView.swift"; sourceTree = "<group>"; };
+		0CE210600CAF42F0A13B5045 /* EditorStudioBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EditorStudioBackgroundView.swift"; path = "ChibiDoll/Views/Components/EditorStudioBackgroundView.swift"; sourceTree = "<group>"; };
+		5AF7C4B7B30F4773A607528B /* PackTabsBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PackTabsBarView.swift"; path = "ChibiDoll/Views/Components/PackTabsBarView.swift"; sourceTree = "<group>"; };
+		F306A716845948AEB8F7EE43 /* CategoryTabsBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CategoryTabsBarView.swift"; path = "ChibiDoll/Views/Components/CategoryTabsBarView.swift"; sourceTree = "<group>"; };
+		0138D210CFB3447098E23F6C /* ItemGridPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ItemGridPanelView.swift"; path = "ChibiDoll/Views/Components/ItemGridPanelView.swift"; sourceTree = "<group>"; };
+		724F7F7730D34EC8A5AF0F4F /* SkinToneSliderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SkinToneSliderView.swift"; path = "ChibiDoll/Views/Components/SkinToneSliderView.swift"; sourceTree = "<group>"; };
+		B8A7AE9DD86F4CBF90D09C30 /* RoomStageCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RoomStageCanvasView.swift"; path = "ChibiDoll/Views/Components/RoomStageCanvasView.swift"; sourceTree = "<group>"; };
+		F7F81DB3E9904DD99EB0EC7C /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HomeScreen.swift"; path = "ChibiDoll/Views/Home/HomeScreen.swift"; sourceTree = "<group>"; };
+		967AC79A2C254AAC9E1C76AF /* RoomScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RoomScreen.swift"; path = "ChibiDoll/Views/Room/RoomScreen.swift"; sourceTree = "<group>"; };
+		514B2E288F3243DD85653FFC /* CharacterEditorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CharacterEditorScreen.swift"; path = "ChibiDoll/Views/Editor/CharacterEditorScreen.swift"; sourceTree = "<group>"; };
+		D177F39936DD441C98D7F068 /* AlbumScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AlbumScreen.swift"; path = "ChibiDoll/Views/Album/AlbumScreen.swift"; sourceTree = "<group>"; };
+		CDCC952DA99247CAA0B16D92 /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsScreen.swift"; path = "ChibiDoll/Views/Settings/SettingsScreen.swift"; sourceTree = "<group>"; };
+		7153D2BE56914342909AE7D2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "ChibiDoll/Resources/Assets.xcassets"; sourceTree = "<group>"; };
+		04299B4CF7624F54AE2D2DD4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "ChibiDoll/Resources/Info.plist"; sourceTree = "<group>"; };
+		1ECA6E230DCD49BFB0F38382 /* ChibiDoll.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ChibiDoll.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		43D99C8AB43842A99201A271 /* Frameworks */ = {
+		7267DD564EEE4955A344AE8C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -71,49 +71,49 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0C7EC25088AB44FF8D33238F = {
+		8331C00AD5DA49FC89471ECF = {
 			isa = PBXGroup;
 			children = (
-				B68EF04FE2E2433493D0B666 /* ChibiDoll */,
-				BBB0809498304CD9936D0EF8 /* Products */,
+				839F15C3E9D744308A91438F /* ChibiDoll */,
+				DB1626A7568043FD98D5780C /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		B68EF04FE2E2433493D0B666 /* ChibiDoll */ = {
+		839F15C3E9D744308A91438F /* ChibiDoll */ = {
 			isa = PBXGroup;
 			children = (
-				6C205F9EDE9C416BA6EC5723 /* ChibiDollApp.swift */,
-				23C079B95EDA4E5FB4D94503 /* CatalogModel.swift */,
-				C2A468CA4EB345D8B0231E83 /* CharacterModel.swift */,
-				C0C9C47BFBE94E34901007E5 /* RoomModel.swift */,
-				1D028AE972734DBB8183C863 /* SkinTonePalette.swift */,
-				CDDD82027877491784F380DE /* CatalogRepository.swift */,
-				7D7A820F7F724AF6AFADF5E5 /* CharacterLogicHelper.swift */,
-				046DB94F4CC74996A0242B59 /* ImageCacheManager.swift */,
-				FBDA4DC83F924AF7AE3F6436 /* RoomRepository.swift */,
-				D4060F808A1E43378954AAA9 /* CuteSoundManager.swift */,
-				409908F037D744CC908F500C /* ChibiDollRendererView.swift */,
-				BEE25497E49440F3B9988594 /* EditorStudioBackgroundView.swift */,
-				359D22878EA74133B7679886 /* PackTabsBarView.swift */,
-				382CAA410A874F57A159E82E /* CategoryTabsBarView.swift */,
-				C4B56929FEC24142B417A63A /* ItemGridPanelView.swift */,
-				2F691E9639FE450EB7CB11E4 /* SkinToneSliderView.swift */,
-				FB5DE3D8D76E4896B00C7F86 /* RoomStageCanvasView.swift */,
-				E4EE996FE94842E882823DDA /* HomeScreen.swift */,
-				03E212FE6447494C896E1F89 /* RoomScreen.swift */,
-				22A736D660924D8EABF3AE85 /* CharacterEditorScreen.swift */,
-				66E24E0D37514357BE20FF7E /* AlbumScreen.swift */,
-				7A37B6FF95744670B95BD026 /* SettingsScreen.swift */,
-				264E307558BD4884B7AE1822 /* Assets.xcassets */,
-				14C72C19DF8A439C8875F560 /* Info.plist */,
+				CA61CD2C43954A8BB9BF37E9 /* ChibiDollApp.swift */,
+				953050AB0CFA4D3A8A4277CD /* CatalogModel.swift */,
+				68F1E754C1D84A68A91BBB8C /* CharacterModel.swift */,
+				02440A62603E4B9DA8B166B5 /* RoomModel.swift */,
+				28C31ED586F14F46B943E83C /* SkinTonePalette.swift */,
+				CC02466521F44D70A820BC22 /* CatalogRepository.swift */,
+				B3D890021125458A9569D5A1 /* CharacterLogicHelper.swift */,
+				7960D5FB245A44D9A5D007D9 /* ImageCacheManager.swift */,
+				30E9B6B4B2274505B04E912C /* RoomRepository.swift */,
+				EF2CEEC84F2449B1AE7895FA /* CuteSoundManager.swift */,
+				DF369BFB87DE4B80BD0EC09C /* ChibiDollRendererView.swift */,
+				0CE210600CAF42F0A13B5045 /* EditorStudioBackgroundView.swift */,
+				5AF7C4B7B30F4773A607528B /* PackTabsBarView.swift */,
+				F306A716845948AEB8F7EE43 /* CategoryTabsBarView.swift */,
+				0138D210CFB3447098E23F6C /* ItemGridPanelView.swift */,
+				724F7F7730D34EC8A5AF0F4F /* SkinToneSliderView.swift */,
+				B8A7AE9DD86F4CBF90D09C30 /* RoomStageCanvasView.swift */,
+				F7F81DB3E9904DD99EB0EC7C /* HomeScreen.swift */,
+				967AC79A2C254AAC9E1C76AF /* RoomScreen.swift */,
+				514B2E288F3243DD85653FFC /* CharacterEditorScreen.swift */,
+				D177F39936DD441C98D7F068 /* AlbumScreen.swift */,
+				CDCC952DA99247CAA0B16D92 /* SettingsScreen.swift */,
+				7153D2BE56914342909AE7D2 /* Assets.xcassets */,
+				04299B4CF7624F54AE2D2DD4 /* Info.plist */,
 			);
 			name = ChibiDoll;
 			sourceTree = "<group>";
 		};
-		BBB0809498304CD9936D0EF8 /* Products */ = {
+		DB1626A7568043FD98D5780C /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				EF48B439373E451493986FB2 /* ChibiDoll.app */,
+				1ECA6E230DCD49BFB0F38382 /* ChibiDoll.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -121,14 +121,14 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		397A2843032A48D398177D7C /* ChibiDoll */ = {
+		5CDB474A482248478693ACFF /* ChibiDoll */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 6A8F24C947074DA28C4A62EC /* Build configuration list for PBXNativeTarget "ChibiDoll" */;
+			buildConfigurationList = F9C7332D8CCA4A26B19BCB74 /* Build configuration list for PBXNativeTarget "ChibiDoll" */;
 			buildPhases = (
-				03EBF9E6A175432C916E0296 /* Sources */,
-				43D99C8AB43842A99201A271 /* Frameworks */,
-				CE634D66A9C74E01AE129FFF /* Resources */,
-				EB83A0C791884CDCABF0B1B6 /* Copy Shared Assets */,
+				D39FE4DD83AF487B925AFFEF /* Sources */,
+				7267DD564EEE4955A344AE8C /* Frameworks */,
+				18A69446AE3F43008C7A150F /* Resources */,
+				6665B2B1925740948250A30C /* Copy Shared Assets */,
 			);
 			buildRules = (
 			);
@@ -136,20 +136,20 @@
 			);
 			name = ChibiDoll;
 			productName = ChibiDoll;
-			productReference = EF48B439373E451493986FB2 /* ChibiDoll.app */;
+			productReference = 1ECA6E230DCD49BFB0F38382 /* ChibiDoll.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		13DD72DA733B4AC89305A4CB /* Project object */ = {
+		E5E52C942C574AC8995F0563 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
 			};
-			buildConfigurationList = 545466DB46A54A3695FFD3D8 /* Build configuration list for PBXProject "ChibiDoll" */;
+			buildConfigurationList = 9C995FEAB8AB41ED8792A80B /* Build configuration list for PBXProject "ChibiDoll" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -157,29 +157,29 @@
 				en,
 				Base,
 			);
-			mainGroup = 0C7EC25088AB44FF8D33238F;
-			productRefGroup = BBB0809498304CD9936D0EF8 /* Products */;
+			mainGroup = 8331C00AD5DA49FC89471ECF;
+			productRefGroup = DB1626A7568043FD98D5780C /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				397A2843032A48D398177D7C /* ChibiDoll */,
+				5CDB474A482248478693ACFF /* ChibiDoll */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		CE634D66A9C74E01AE129FFF /* Resources */ = {
+		18A69446AE3F43008C7A150F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				84F3255FAEF445B6883AE073 /* Assets.xcassets in Resources */,
+				A11DDF88BBC04B02B6BAE425 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		EB83A0C791884CDCABF0B1B6 /* Copy Shared Assets */ = {
+		6665B2B1925740948250A30C /* Copy Shared Assets */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -196,39 +196,39 @@
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		03EBF9E6A175432C916E0296 /* Sources */ = {
+		D39FE4DD83AF487B925AFFEF /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				16148D9F451744968A76A5F4 /* ChibiDollApp.swift in Sources */,
-				AE81E3734CC644778D23C62E /* CatalogModel.swift in Sources */,
-				CCC3B1880EC540CDB55BD440 /* CharacterModel.swift in Sources */,
-				81ECA140E3F84AEFB85C06C2 /* RoomModel.swift in Sources */,
-				BF20DBA3CCB549559E249423 /* SkinTonePalette.swift in Sources */,
-				D19590806F14451AB6BE43A5 /* CatalogRepository.swift in Sources */,
-				61ECF4126AA2477084DCA355 /* CharacterLogicHelper.swift in Sources */,
-				85EA667178834792875047EE /* ImageCacheManager.swift in Sources */,
-				377A6D0A526F44048888A453 /* RoomRepository.swift in Sources */,
-				22048DF6410B41ADB1F9F98F /* CuteSoundManager.swift in Sources */,
-				B12C82C046CD403C9B09C73B /* ChibiDollRendererView.swift in Sources */,
-				8548273C2BFE442AB6C930C0 /* EditorStudioBackgroundView.swift in Sources */,
-				6939F477871F48B784B0EA79 /* PackTabsBarView.swift in Sources */,
-				5D3D241E173B4B41B46A2C98 /* CategoryTabsBarView.swift in Sources */,
-				CBBB8E28D5BA451094AD061F /* ItemGridPanelView.swift in Sources */,
-				B6EAA78734B74F6493B42E2B /* SkinToneSliderView.swift in Sources */,
-				F16F3A8E7DAD432685C5F62F /* RoomStageCanvasView.swift in Sources */,
-				F8FFA2F6C1A04496B597D69E /* HomeScreen.swift in Sources */,
-				6AF6281FC4AF4D8DBE60FC37 /* RoomScreen.swift in Sources */,
-				83B322B20AD5466CBCF201D2 /* CharacterEditorScreen.swift in Sources */,
-				9F16F982B876441E9953B801 /* AlbumScreen.swift in Sources */,
-				92FA14E5AD5F4D5BB380FC48 /* SettingsScreen.swift in Sources */,
+				71A9400DD12340F998DD98CC /* ChibiDollApp.swift in Sources */,
+				D750D4BD6E474950BC42EC63 /* CatalogModel.swift in Sources */,
+				D05CD3EA2F5B4F4DA129C131 /* CharacterModel.swift in Sources */,
+				5599A20EC4294286B1B33E6A /* RoomModel.swift in Sources */,
+				B677FB57C8FB4113A37E6284 /* SkinTonePalette.swift in Sources */,
+				AC80E229553D4C7B9CDBD13A /* CatalogRepository.swift in Sources */,
+				390F200AA31B4CCC9485BC76 /* CharacterLogicHelper.swift in Sources */,
+				7B72F516ED434EEBB697C459 /* ImageCacheManager.swift in Sources */,
+				F782D7F3EA5B4CD4897B42A0 /* RoomRepository.swift in Sources */,
+				7A73C431B484422D9748947C /* CuteSoundManager.swift in Sources */,
+				BEA959723CFE4D729B670550 /* ChibiDollRendererView.swift in Sources */,
+				FA3AF187B3EE448AB62F4DF5 /* EditorStudioBackgroundView.swift in Sources */,
+				EB79234F934B474799CF1FCB /* PackTabsBarView.swift in Sources */,
+				0C868083ADDC4DB88EA0782B /* CategoryTabsBarView.swift in Sources */,
+				45C5579CA28B4CABA2BE6373 /* ItemGridPanelView.swift in Sources */,
+				14E4370AFF4A41B0BBC0B3FF /* SkinToneSliderView.swift in Sources */,
+				EE25DFE7A0304ECF95277F93 /* RoomStageCanvasView.swift in Sources */,
+				310664F6A286499980BE92B1 /* HomeScreen.swift in Sources */,
+				F83FB868FDF3467EAE6DC6BB /* RoomScreen.swift in Sources */,
+				7CFAA236E9844A48BCA0596B /* CharacterEditorScreen.swift in Sources */,
+				5333ACA66E084B9F9C6B5FF4 /* AlbumScreen.swift in Sources */,
+				ED5A781170F449C88500C363 /* SettingsScreen.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		057F70AA5DE8448D9EBE0963 /* Debug */ = {
+		47AC78912ACA487B87E32D9D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -240,7 +240,7 @@
 			};
 			name = Debug;
 		};
-		61BEC430786743AE8EABFCCD /* Release */ = {
+		338E318A0C654E509207710D /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -253,13 +253,14 @@
 			};
 			name = Release;
 		};
-		FC9228AC92064E8B90782977 /* Debug */ = {
+		B307128CA5FC4E359B4C8A22 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = ChibiDoll/Resources/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
@@ -273,13 +274,14 @@
 			};
 			name = Debug;
 		};
-		D66B2B7688944D6FBD3330A4 /* Release */ = {
+		5C49694C50D244D5B09198C3 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = ChibiDoll/Resources/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
@@ -296,25 +298,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		545466DB46A54A3695FFD3D8 /* Build configuration list for PBXProject "ChibiDoll" */ = {
+		9C995FEAB8AB41ED8792A80B /* Build configuration list for PBXProject "ChibiDoll" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				057F70AA5DE8448D9EBE0963 /* Debug */,
-				61BEC430786743AE8EABFCCD /* Release */,
+				47AC78912ACA487B87E32D9D /* Debug */,
+				338E318A0C654E509207710D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		6A8F24C947074DA28C4A62EC /* Build configuration list for PBXNativeTarget "ChibiDoll" */ = {
+		F9C7332D8CCA4A26B19BCB74 /* Build configuration list for PBXNativeTarget "ChibiDoll" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				FC9228AC92064E8B90782977 /* Debug */,
-				D66B2B7688944D6FBD3330A4 /* Release */,
+				B307128CA5FC4E359B4C8A22 /* Debug */,
+				5C49694C50D244D5B09198C3 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 13DD72DA733B4AC89305A4CB /* Project object */;
+	rootObject = E5E52C942C574AC8995F0563 /* Project object */;
 }
